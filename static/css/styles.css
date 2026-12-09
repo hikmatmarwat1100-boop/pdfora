@@ -111,3 +111,39 @@ a{color:inherit}img,svg{display:block;max-width:100%}button,input,select{font:in
 @media(max-width:800px){.site-trust-inner{grid-template-columns:1fr}.site-trust-inner>span,.site-trust-inner>span:first-child,.site-trust-inner>span:last-child{padding:12px 0;border-right:0;border-bottom:1px solid var(--line)}.site-trust-inner>span:last-child{border-bottom:0}.related-tools{position:static}.tool-page-hero{padding-bottom:34px}.tool-workspace-section{padding-top:26px}.article-main>section+section{padding-top:24px;margin-top:24px}}
 @media(max-width:560px){.container{width:min(var(--max),calc(100% - 28px))}.section{padding:66px 0}.home-hero{padding-top:64px}.tool-page-hero h1{font-size:clamp(2.25rem,12vw,3.5rem)}.tool-page-hero p{font-size:.98rem}.tool-workspace{border-radius:18px}.drop-zone{padding-left:18px;padding-right:18px}.button.large{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* PDF Guide Readability Improvement */
+.content-page-section > .prose-card.rich-prose {
+  width: 100%;
+  max-width: 1040px;
+  padding: 48px;
+}
+
+.content-page-section .rich-prose p,
+.content-page-section .rich-prose li {
+  color: var(--ink-2);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.content-page-section .rich-prose h2 {
+  font-size: 1.65rem;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.content-page-section .rich-prose h3 {
+  font-size: 1.15rem;
+  line-height: 1.45;
+  margin: 22px 0 10px;
+}
+
+@media (max-width: 700px) {
+  .content-page-section > .prose-card.rich-prose {
+    padding: 26px 20px;
+  }
+
+  .content-page-section .rich-prose h2 {
+    font-size: 1.4rem;
+  }
+}
