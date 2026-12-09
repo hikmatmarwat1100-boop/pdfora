@@ -178,3 +178,20 @@ a{color:inherit}img,svg{display:block;max-width:100%}button,input,select{font:in
         font-size: 14px;
     }
 }
+
+/* Mobile table overflow fix */
+@media (max-width: 700px) {
+  .content-page-section .rich-prose table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .content-page-section .rich-prose th,
+  .content-page-section .rich-prose td {
+    padding: 10px 12px;
+  }
+}
