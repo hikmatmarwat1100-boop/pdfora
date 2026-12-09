@@ -147,3 +147,34 @@ a{color:inherit}img,svg{display:block;max-width:100%}button,input,select{font:in
     font-size: 1.4rem;
   }
 }
+/* Final article readability improvement */
+.article-main p,
+.article-main li,
+.content-page-section .rich-prose p,
+.content-page-section .rich-prose li {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.article-main table,
+.content-page-section .rich-prose table {
+    width: 100%;
+    font-size: 14px;
+}
+
+.article-main th,
+.article-main td,
+.content-page-section .rich-prose th,
+.content-page-section .rich-prose td {
+    padding: 10px;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .article-main p,
+    .article-main li,
+    .content-page-section .rich-prose p,
+    .content-page-section .rich-prose li {
+        font-size: 14px;
+    }
+}
