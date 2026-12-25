@@ -195,3 +195,30 @@ a{color:inherit}img,svg{display:block;max-width:100%}button,input,select{font:in
     padding: 10px 12px;
   }
 }
+
+/* Homepage task selector: real navigation, no simulated performance or document claims. */
+.hero-copy h1{font-size:clamp(3.1rem,5.35vw,5.35rem);max-width:13ch;line-height:1.03}
+.hero-workflow{position:relative;padding:27px;background:#fff;border:1px solid #dce1ec;border-radius:25px;box-shadow:var(--shadow-lg);min-width:0}
+.hero-workflow-header{display:flex;gap:13px;align-items:center}
+.workflow-icon{display:grid;place-items:center;flex:0 0 43px;height:43px;border-radius:13px;background:#eeedff;color:#4f46e5;font-weight:850;font-size:1.05rem}
+.hero-workflow-header>.workflow-icon{background:#4f46e5;color:#fff;font-size:.78rem;letter-spacing:.05em;height:48px;flex-basis:48px}
+.hero-workflow-header h2{font-size:1.36rem;line-height:1.22;margin:2px 0 0;letter-spacing:-.035em;color:var(--ink)}
+.hero-workflow>p{font-size:.87rem;line-height:1.55;color:var(--muted);margin:15px 0}
+.hero-workflow-links{display:grid;gap:8px}
+.hero-workflow-links>a{display:grid;grid-template-columns:43px minmax(0,1fr) auto;align-items:center;gap:11px;border:1px solid #e6e8f1;padding:10px;border-radius:13px;text-decoration:none;color:var(--ink);transition:background .15s,border-color .15s}
+.hero-workflow-links>a:hover,.hero-workflow-links>a:focus-visible{background:#f8f7ff;border-color:#aaa6fb}
+.hero-workflow-links strong,.hero-workflow-links small{display:block;line-height:1.35}
+.hero-workflow-links strong{font-size:.92rem}
+.hero-workflow-links small{font-size:.74rem;color:var(--muted);margin-top:3px}
+.hero-workflow-links>a>span:last-child,.workflow-all{font-weight:750;color:#4f46e5}
+.workflow-all{display:flex;justify-content:space-between;align-items:center;text-decoration:none;padding:14px 3px 11px;font-size:.86rem}
+.workflow-note{border-top:1px solid #e6e8f1;padding-top:12px;font-size:.76rem;line-height:1.55;color:var(--muted)}
+.workflow-note a,.practice-case a{color:#4f46e5;text-decoration:underline;text-underline-offset:3px}
+.practice-case{padding:18px 20px;border:1px solid #e1e4f6;border-radius:14px;background:#f8f9ff;margin-top:26px}
+.practice-case h2{margin-top:0}
+@media(max-width:1020px){.hero-workflow{max-width:620px;width:100%;margin:0 auto}.hero-copy h1{max-width:15ch}}
+@media(max-width:560px){.hero-workflow{padding:18px}.hero-copy h1{font-size:clamp(2.7rem,11vw,4.1rem)}.hero-workflow-header h2{font-size:1.15rem}.hero-workflow-links>a{gap:8px;grid-template-columns:39px minmax(0,1fr) auto}.workflow-icon{height:39px}.hero-workflow-links small{font-size:.72rem}}
+
+/* Keep the homepage trust descriptions unobscured by the search card. */
+.site-trust-bar + .search-band{margin-top:24px}
+@media(max-width:700px){.site-trust-bar + .search-band{margin-top:16px}}
