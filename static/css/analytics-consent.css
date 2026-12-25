@@ -1,0 +1,14 @@
+/* Non-modal, in-flow notice. The tool and its controls stay available. */
+.analytics-choice[hidden]{display:none!important}
+.analytics-choice{background:#f5f6ff;border-bottom:1px solid #dbe0f1;color:#192237}
+.analytics-choice-inner{width:min(100% - 32px,1160px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.analytics-choice h2{font-size:1rem;margin:0 0 5px;letter-spacing:normal}
+.analytics-choice p{font-size:.87rem;line-height:1.6;margin:0;color:#3d465a}
+.analytics-choice a{color:#4535db;text-decoration:underline}
+.analytics-choice-actions{display:flex;gap:8px;flex-wrap:wrap;flex-shrink:0}
+.analytics-choice-actions button{font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;padding:10px 14px;border:1px solid #5946e8;border-radius:10px;color:#372ca7;background:#fff}
+.analytics-choice-actions button:hover,.analytics-choice-actions button:focus-visible{outline:2px solid #3829b6;outline-offset:2px;background:#eeecff}
+.analytics-settings{font:inherit;cursor:pointer;background:none;border:0;padding:0;color:inherit;text-decoration:underline;font-size:.82rem}
+.analytics-settings:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.analytics-choice-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:760px){.analytics-choice-inner{display:grid;gap:12px}.analytics-choice-actions{flex-wrap:wrap}.analytics-choice-actions button{flex:1 1 128px}}
