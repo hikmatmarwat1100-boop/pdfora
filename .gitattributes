@@ -1,0 +1,6 @@
+static/samples/*.pdf binary
+static/samples/*.docx binary
+static/samples/*.xlsx binary
+static/samples/*.pptx binary
+static/samples/*.png binary
+static/samples/*.jpg binary

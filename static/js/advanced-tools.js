@@ -586,28 +586,28 @@
     }
 
     const output = await PDFDocument.create();
-    const font = await output.embedFont(StandardFonts.Helvetica);
     try {
       for (let i = 0; i < rendered.length; i += 1) {
-        const imgBlob = rendered[i].blob;
-        const result = await worker.recognize(imgBlob);
-        const img = await output.embedPng(await imgBlob.arrayBuffer());
-        const pageW = Number(rendered[i].sourceWidth || rendered[i].width * 72 / (rendered[i].dpi || 150));
-        const pageH = Number(rendered[i].sourceHeight || rendered[i].height * 72 / (rendered[i].dpi || 150));
-        const page = output.addPage([pageW, pageH]);
-        page.drawImage(img, { x:0, y:0, width:pageW, height:pageH });
-        const text = String(result.data.text || '').replace(/[\u0000-\u001f]+/g, ' ').replace(/\s+/g,' ').trim();
-        if (text) {
-          const chunks = text.match(/.{1,90}(?:\s|$)/g) || [text];
-          chunks.slice(0,120).forEach((chunk, idx) => page.drawText(chunk.trim(), {
-            x: 4,
-            y: Math.max(2, 12 + idx * 4),
-            size: 3,
-            font,
-            opacity: 0.001,
-            color: rgb(1,1,1)
-          }));
+        // Tesseract generates its own Unicode-aware, positioned hidden text layer.
+        // Do not encode recognition output with the Latin-only PDF Helvetica font.
+        const result = await worker.recognize(
+          rendered[i].blob,
+          { pdfTitle: 'PDFora OCR', pdfTextOnly: false },
+          { pdf: true, text: true }
+        );
+        const pdfBytes = result.data?.pdf;
+        if (!pdfBytes?.length && !(pdfBytes instanceof ArrayBuffer)) {
+          throw new Error('OCR did not produce a searchable PDF page. Please try again with a clearer scan.');
         }
+        const pagePdf = await PDFDocument.load(pdfBytes instanceof ArrayBuffer ? pdfBytes : new Uint8Array(pdfBytes), { updateMetadata: false });
+        if (pagePdf.getPageCount() !== 1) throw new Error('OCR returned an unexpected number of pages.');
+        const [page] = await output.copyPages(pagePdf, [0]);
+        const width = rendered[i].sourceWidth;
+        const height = rendered[i].sourceHeight;
+        if (width > 0 && height > 0 && page.getWidth() > 0 && page.getHeight() > 0) {
+          page.scale(width / page.getWidth(), height / page.getHeight());
+        }
+        output.addPage(page);
         progress?.(.2 + .8 * ((i+1)/rendered.length));
       }
     } finally {
