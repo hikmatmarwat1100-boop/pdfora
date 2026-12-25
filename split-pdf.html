@@ -28,8 +28,10 @@
 <title>Split PDF Online Free – Separate PDF Pages | PDFora</title>
 <link href="/static/img/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/static/css/styles.css" rel="stylesheet"/>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Split PDF", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any modern web browser", "description": "Split a PDF into individual page files and download the pages together in one ZIP archive.", "url": "https://pdfora.site/split-pdf", "inLanguage": "en"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the ZIP contain?", "acceptedAnswer": {"@type": "Answer", "text": "It contains one PDF file for each page in the original document, named in page order."}}, {"@type": "Question", "name": "Will splitting reduce page quality?", "acceptedAnswer": {"@type": "Answer", "text": "The pages are copied into separate PDFs without rasterizing them, so this operation is not an image-quality conversion."}}, {"@type": "Question", "name": "Can I split only a range?", "acceptedAnswer": {"@type": "Answer", "text": "This tool exports every page. Use Extract PDF Pages when you want only selected pages."}}, {"@type": "Question", "name": "Is there a page limit?", "acceptedAnswer": {"@type": "Answer", "text": "Very large PDFs may be limited by the memory and processing capacity available in your browser or device."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pdfora.site"}, {"@type": "ListItem", "position": 2, "name": "PDF Tools", "item": "https://pdfora.site/pdf-tools"}, {"@type": "ListItem", "position": 3, "name": "Split PDF", "item": "https://pdfora.site/split-pdf"}]}]</script>
-<script data-pdfora-app="1" type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Split PDF Online", "url": "https://pdfora.site/split-pdf", "description": "Split a PDF online for free. Export each PDF page as its own PDF file and download all pages together in a convenient ZIP archive.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://pdfora.site/split-pdf#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pdfora.site/"},{"@type":"ListItem","position":2,"name":"PDF Tools","item":"https://pdfora.site/pdf-tools"},{"@type":"ListItem","position":3,"name":"Split PDF","item":"https://pdfora.site/split-pdf"}]},{"@type":"WebApplication","@id":"https://pdfora.site/split-pdf#application","url":"https://pdfora.site/split-pdf","name":"Split PDF Online","description":"Split a PDF online for free. Export each PDF page as its own PDF file and download all pages together in a convenient ZIP archive.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","browserRequirements":"Requires JavaScript and a modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"en","isAccessibleForFree":true}]}</script>
+<link rel="stylesheet" href="/static/css/related-tool-guidance.css"/>
+</head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header" id="siteHeader">
@@ -157,44 +159,17 @@
 <section><h2>Common ways to use Split PDF</h2><ul class="article-points"><li>Separate a scanned packet into individual records</li><li>Create one-page files for separate uploads</li><li>Archive or rename pages independently</li><li>Share only selected page files after splitting locally</li></ul></section>
 <section><h2>Tips for better results</h2><ul class="article-points"><li>Use Extract PDF Pages instead if you only need a few selected pages in one new PDF.</li><li>Use Delete PDF Pages if your goal is simply to remove unwanted pages.</li><li>The output ZIP can contain many files, so check your device has enough free storage.</li><li>Keep the original PDF until you have checked the split files.</li></ul></section>
 <section><h2>Frequently asked questions</h2><div class="faq-list"><details open=""><summary>What does the ZIP contain?</summary><p>It contains one PDF file for each page in the original document, named in page order.</p></details><details><summary>Will splitting reduce page quality?</summary><p>The pages are copied into separate PDFs without rasterizing them, so this operation is not an image-quality conversion.</p></details><details><summary>Can I split only a range?</summary><p>This tool exports every page. Use Extract PDF Pages when you want only selected pages.</p></details><details><summary>Is there a page limit?</summary><p>Very large PDFs may be limited by the memory and processing capacity available in your browser or device.</p></details></div></section>
-<section><h2>Choose split points that match the document structure</h2><p>Splitting by page number is simple, but meaningful boundaries are better than arbitrary ones. A report may have a cover section, main body, appendices, and exhibits; a scanned packet may contain several independent forms. Note the page ranges before processing so each output has a clear purpose and no page is accidentally omitted or duplicated.</p><p>If the source PDF contains printed page numbers that do not match the PDF viewer page count, use the viewer count for the split operation and verify the content afterward. Front matter often uses roman numerals or unnumbered pages, so “page 10” printed on paper may not be the tenth page in the file.</p></section><section><h2>Check each exported part independently</h2><p>Open every generated PDF, confirm the first and last page, and use descriptive filenames before sharing. Splitting does not automatically create a meaningful title, accessibility structure, or legal relationship between the pieces. If a recipient expects one complete record, confirm that separate files are acceptable before sending them.</p></section><section class="practice-case"><h2>Separate a three-page packet for individual uploads</h2><p>Practice with a fictional <a href="/static/samples/practice-packet.pdf" download>practice-packet.pdf</a>. It contains no personal information.</p><p>Process the packet and open the downloaded ZIP archive. Each source page becomes an individual PDF, not a multi-page range.</p><p><strong>Check your result:</strong> Expect three single-page files. Rename the review page independently if it is the only page requested. For a combined subset, use Extract PDF Pages instead.</p><p><a href="/guides/organize-pdf-pages">Read the related guide</a> · <a href="/guides/practice-with-sample-pdfs">More practice files</a></p></section></article>
-<aside class="related-tools"><span class="eyebrow">Related PDF tools</span><h2>Continue your workflow</h2><a class="tool-card" data-category="organize" data-tool-name="merge pdf" href="/merge-pdf">
-<span class="tool-icon"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
-<path d="M4 5h6v6H4zM14 13h6v6h-6zM10 8h3a3 3 0 0 1 3 3v2M14 16h-3a3 3 0 0 1-3-3v-2"></path>
-</svg></span>
-<span class="tool-copy">
-<strong>Merge PDF</strong>
-<small>Combine PDF files into one.</small>
-</span>
-<svg aria-hidden="true" class="tool-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-</a><a class="tool-card" data-category="organize" data-tool-name="extract pdf pages" href="/extract-pdf-pages">
-<span class="tool-icon"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+<section><h2>Choose split points that match the document structure</h2><p>Splitting by page number is simple, but meaningful boundaries are better than arbitrary ones. A report may have a cover section, main body, appendices, and exhibits; a scanned packet may contain several independent forms. Note the page ranges before processing so each output has a clear purpose and no page is accidentally omitted or duplicated.</p><p>If the source PDF contains printed page numbers that do not match the PDF viewer page count, use the viewer count for the split operation and verify the content afterward. Front matter often uses roman numerals or unnumbered pages, so “page 10” printed on paper may not be the tenth page in the file.</p></section><section><h2>Check each exported part independently</h2><p>Open every generated PDF, confirm the first and last page, and use descriptive filenames before sharing. Splitting does not automatically create a meaningful title, accessibility structure, or legal relationship between the pieces. If a recipient expects one complete record, confirm that separate files are acceptable before sending them.</p></section><section class="practice-case"><h2>Separate a three-page packet for individual uploads</h2><p>Practice with a fictional <a href="/static/samples/practice-packet.pdf" download>practice-packet.pdf</a>. It contains no personal information.</p><p>Process the packet and open the downloaded ZIP archive. Each source page becomes an individual PDF, not a multi-page range.</p><p><strong>Check your result:</strong> Expect three single-page files. Rename the review page independently if it is the only page requested. For a combined subset, use Extract PDF Pages instead.</p><p><a href="/guides/organize-pdf-pages">Guide to choosing a PDF page operation</a> · <a href="/guides/practice-with-sample-pdfs">More practice files</a></p></section></article>
+<aside class="related-tools"><span class="eyebrow">Related PDF tools</span><h2>Continue your workflow</h2><a class="tool-card" href="/extract-pdf-pages"><span class="tool-icon"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
 <path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6M12 10v6"></path>
 </svg></span>
-<span class="tool-copy">
-<strong>Extract PDF Pages</strong>
-<small>Save selected PDF pages.</small>
-</span>
-<svg aria-hidden="true" class="tool-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-</a><a class="tool-card" data-category="organize" data-tool-name="delete pdf pages" href="/delete-pdf-pages">
-<span class="tool-icon"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
-<path d="M4 7h16M9 7V4h6v3M8 10v8M12 10v8M16 10v8M6 7l1 14h10l1-14"></path>
+<span class="tool-copy"><strong>Extract PDF Pages</strong><small>Keep several selected pages together instead.</small></span></a><a class="tool-card" href="/merge-pdf"><span class="tool-icon"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+<path d="M4 5h6v6H4zM14 13h6v6h-6zM10 8h3a3 3 0 0 1 3 3v2M14 16h-3a3 3 0 0 1-3-3v-2"></path>
 </svg></span>
-<span class="tool-copy">
-<strong>Delete PDF Pages</strong>
-<small>Remove pages from a PDF.</small>
-</span>
-<svg aria-hidden="true" class="tool-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-</a><a class="tool-card" data-category="organize" data-tool-name="reorder pdf pages" href="/reorder-pdf-pages">
-<span class="tool-icon"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
-<path d="M8 6h12M8 12h12M8 18h12M3 6h.01M3 12h.01M3 18h.01"></path>
+<span class="tool-copy"><strong>Merge PDF</strong><small>Recombine independent PDF parts.</small></span></a><a class="tool-card" href="/compress-pdf"><span class="tool-icon"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+<path d="M8 3H4v4M16 3h4v4M8 21H4v-4M16 21h4v-4M9 9l3 3 3-3M12 12v6"></path>
 </svg></span>
-<span class="tool-copy">
-<strong>Reorder PDF Pages</strong>
-<small>Change PDF page order.</small>
-</span>
-<svg aria-hidden="true" class="tool-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-</a></aside>
+<span class="tool-copy"><strong>Compress PDF</strong><small>Reduce the size of a resulting document if needed.</small></span></a></aside>
 </div>
 </section>
 </main>

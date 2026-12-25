@@ -1,0 +1,4 @@
+/* Explain the related operation without hiding its description. */
+.related-tools .tool-copy small{display:block;line-height:1.45;overflow-wrap:anywhere}
+.related-tools .tool-card{align-items:center;min-height:88px}
+.related-tools .article-points{grid-column:1/-1}
